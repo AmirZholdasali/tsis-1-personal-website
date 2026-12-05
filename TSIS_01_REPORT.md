@@ -2,7 +2,7 @@
 
 **Student:** Amir Zholdassali — Information Systems, KBTU
 **Project:** Personal website (React + Vite + Tailwind CSS + i18next, KK / RU / EN)
-**Repository:** [github.com/AmirZholdasali/personal-website](https://github.com/AmirZholdasali/personal-website)
+**Repository:** [github.com/AmirZholdasali/tsis-1-personal-website](https://github.com/AmirZholdasali/tsis-1-personal-website)
 **Live site:** [amir-tsis-freedev-app.rf.gd](https://amir-tsis-freedev-app.rf.gd/)
 
 | Task | Status | Main evidence |
@@ -245,7 +245,7 @@ Measured on the live InfinityFree site in Chrome DevTools, mobile mode.
 
 ## T7 — Repository, AI Workflow & Agentic Code Review
 
-**Repository:** [github.com/AmirZholdasali/personal-website](https://github.com/AmirZholdasali/personal-website)
+**Repository:** [github.com/AmirZholdasali/tsis-1-personal-website](https://github.com/AmirZholdasali/tsis-1-personal-website)
 Contents: source code, `REQUIREMENTS.md`, `DESIGN.md`, `README.md` (scripts and deployment steps), and this report. `node_modules`, `dist` and `coverage` are ignored by git.
 
 ### AI workflow
