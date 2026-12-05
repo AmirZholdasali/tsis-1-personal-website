@@ -1,0 +1,20 @@
+[
+  {
+    "id": "smart-campus",
+    "tech": ["JavaScript", "Node.js", "Jest", "Acceptance criteria"],
+    "links": {
+      "source": "https://github.com/YOUR-GITHUB-USERNAME/smart-campus-checker",
+      "demo": null
+    }
+  },
+  {
+    "id": "expense-tracker",
+    "tech": ["React", "LocalStorage", "Tailwind CSS"],
+    "links": { "source": "https://github.com/YOUR-GITHUB-USERNAME/expense-tracker", "demo": null }
+  },
+  {
+    "id": "personal-website",
+    "tech": ["React", "Vite", "Tailwind CSS", "i18next"],
+    "links": { "source": "https://github.com/YOUR-GITHUB-USERNAME/personal-website", "demo": null }
+  }
+]

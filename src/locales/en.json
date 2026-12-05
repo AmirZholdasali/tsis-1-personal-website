@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Amir Zholdassali – Information Systems Student",
+    "description": "Personal website of Amir Zholdassali, Information Systems student at KBTU."
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation",
+    "language": "Language",
+    "opensNewTab": "(opens in a new tab)"
+  },
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Amir Zholdassali",
+    "title": "Information Systems Student at KBTU",
+    "tagline": "Passionate about programming, sports, and music.",
+    "ctaProjects": "View my projects",
+    "ctaContact": "Get in touch"
+  },
+  "about": {
+    "heading": "About me",
+    "bio": "Passionate about programming, sports, and music. Driven by continuous self-improvement and a desire to build a balanced, fulfilling life.",
+    "educationTitle": "Education",
+    "education": "KBTU, Information Systems",
+    "previousEducation": "Previous: General Education School №84",
+    "achievementsTitle": "Achievements",
+    "achievements": [
+      "Enrolled in the Information Systems program at KBTU.",
+      "Successfully completed a rigorous Software Engineering course focused on AI-assisted development and modern engineering workflows."
+    ],
+    "futureTitle": "Future plans",
+    "future": "To become a skilled software engineer, contribute to meaningful projects, and maintain a healthy work-life balance.",
+    "skillsTitle": "Skills & interests",
+    "interests": ["Programming", "Sports", "Music"]
+  },
+  "projects": {
+    "heading": "Projects",
+    "subtitle": "Work I built this semester in the Software Engineering course.",
+    "source": "Source code",
+    "demo": "Live demo",
+    "items": {
+      "smart-campus": {
+        "title": "Smart Campus Checker",
+        "description": "A room-booking app for the university campus: checks room availability, prevents double bookings, and is verified with acceptance criteria and automated tests."
+      },
+      "expense-tracker": {
+        "title": "Expense Tracker",
+        "description": "A personal finance app for recording income and expenses, grouping them by category, and viewing monthly totals."
+      },
+      "personal-website": {
+        "title": "Personal Website",
+        "description": "This site: a responsive, trilingual (KK/RU/EN) portfolio built with React, Vite, Tailwind CSS, and i18next, deployed as a static build."
+      }
+    }
+  },
+  "contact": {
+    "heading": "Contact",
+    "text": "Have a question or an idea for a project? Feel free to reach out.",
+    "email": "Email me"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  }
+}
