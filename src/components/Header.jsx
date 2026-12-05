@@ -1,17 +1,29 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import LanguageSwitcher from './LanguageSwitcher.jsx';
 
 const NAV_ITEMS = ['about', 'projects', 'contact'];
 
+// Move keyboard/screen-reader focus to the target section (FR-02). The browser still
+// performs the normal fragment navigation (smooth scroll + URL hash) afterwards.
+function focusSection(id) {
+  document.getElementById(id)?.focus({ preventScroll: true });
+}
+
 export default function Header() {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
+  const toggleRef = useRef(null);
 
-  // Close the mobile menu with Escape (AC-12)
+  // Close the mobile menu with Escape and return focus to the toggle (AC-12)
   useEffect(() => {
     if (!open) return;
-    const onKey = (e) => e.key === 'Escape' && setOpen(false);
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        setOpen(false);
+        toggleRef.current?.focus();
+      }
+    };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
@@ -34,7 +46,7 @@ export default function Header() {
           <ul className="flex items-center gap-1">
             {NAV_ITEMS.map((id) => (
               <li key={id}>
-                <a href={`#${id}`} className={linkClass}>
+                <a href={`#${id}`} onClick={() => focusSection(id)} className={linkClass}>
                   {t(`nav.${id}`)}
                 </a>
               </li>
@@ -47,6 +59,7 @@ export default function Header() {
         <div className="flex items-center gap-2 md:hidden">
           <LanguageSwitcher />
           <button
+            ref={toggleRef}
             type="button"
             aria-expanded={open}
             aria-controls="mobile-menu"
@@ -80,7 +93,10 @@ export default function Header() {
             <li key={id}>
               <a
                 href={`#${id}`}
-                onClick={() => setOpen(false)}
+                onClick={() => {
+                  setOpen(false);
+                  focusSection(id);
+                }}
                 className={`${linkClass} block py-3 text-base`}
               >
                 {t(`nav.${id}`)}

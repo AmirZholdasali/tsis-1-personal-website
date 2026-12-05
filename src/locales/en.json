@@ -38,23 +38,24 @@
     "futureTitle": "Future plans",
     "future": "To become a skilled software engineer, contribute to meaningful projects, and maintain a healthy work-life balance.",
     "skillsTitle": "Skills & interests",
+    "skills": ["AI-assisted development"],
     "interests": ["Programming", "Sports", "Music"]
   },
   "projects": {
     "heading": "Projects",
-    "subtitle": "Work I built this semester in the Software Engineering course.",
+    "subtitle": "Selected projects I have built during my studies.",
     "source": "Source code",
     "demo": "Live demo",
     "items": {
-      "smart-campus": {
-        "title": "Smart Campus Checker",
-        "description": "A room-booking app for the university campus: checks room availability, prevents double bookings, and is verified with acceptance criteria and automated tests."
+      "hotel-booking-microservices": {
+        "title": "Hotel Booking Microservices",
+        "description": "A hotel booking platform built as Spring Boot microservices, with PostgreSQL storage, event messaging through Kafka, and Docker containers."
       },
-      "expense-tracker": {
-        "title": "Expense Tracker",
-        "description": "A personal finance app for recording income and expenses, grouping them by category, and viewing monthly totals."
+      "University-system": {
+        "title": "University System",
+        "description": "A Java application that models a university: students, teachers, courses, and enrollment, built with object-oriented design principles."
       },
-      "personal-website": {
+      "tsis-1-personal-website": {
         "title": "Personal Website",
         "description": "This site: a responsive, trilingual (KK/RU/EN) portfolio built with React, Vite, Tailwind CSS, and i18next, deployed as a static build."
       }

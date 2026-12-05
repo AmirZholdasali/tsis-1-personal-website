@@ -12,7 +12,7 @@ export default function Contact() {
         <p className="max-w-xl text-lg text-slate-300">{t('contact.text')}</p>
         <a
           href={`mailto:${profile.email}`}
-          className="mt-8 inline-block rounded-lg bg-sky-400 px-6 py-3 font-semibold text-slate-950 transition-colors hover:bg-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
+          className="mt-8 inline-block max-w-full break-words rounded-lg bg-sky-400 px-6 py-3 font-semibold text-slate-950 transition-colors hover:bg-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
         >
           {t('contact.email')}: {profile.email}
         </a>

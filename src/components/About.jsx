@@ -15,6 +15,9 @@ export default function About() {
   const { t } = useTranslation();
   const achievements = t('about.achievements', { returnObjects: true });
   const interests = t('about.interests', { returnObjects: true });
+  // Tech names come from profile.json; descriptive skills are translated in the locale files.
+  const skills = t('about.skills', { returnObjects: true });
+  const asList = (value) => (Array.isArray(value) ? value : []);
 
   return (
     <Section id="about" title={t('about.heading')} className="border-t border-slate-900">
@@ -47,7 +50,7 @@ export default function About() {
 
         <Card title={t('about.skillsTitle')}>
           <ul className="flex flex-wrap gap-2">
-            {[...profile.skills, ...(Array.isArray(interests) ? interests : [])].map((skill) => (
+            {[...profile.skills, ...asList(skills), ...asList(interests)].map((skill) => (
               <li
                 key={skill}
                 className="rounded-full border border-slate-700 bg-slate-800/60 px-3 py-1 text-sm text-slate-200"

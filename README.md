@@ -10,6 +10,8 @@ Built with React + Vite + Tailwind CSS + i18next (Kazakh / Russian / English).
 | `npm run dev` | Start dev server |
 | `npm run build` | Production build into `dist/` |
 | `npm run preview` | Serve the production build locally |
+| `npm run test` / `npm run test:watch` | Run Vitest + React Testing Library tests |
+| `npm run coverage` | Tests with coverage report (`coverage/index.html`, 70% threshold) |
 | `npm run lint` / `npm run format` | ESLint / Prettier |
 
 ## Project structure

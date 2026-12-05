@@ -1,20 +1,39 @@
 [
   {
-    "id": "smart-campus",
-    "tech": ["JavaScript", "Node.js", "Jest", "Acceptance criteria"],
+    "id": "hotel-booking-microservices",
+    "tech": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Docker",
+      "Kafka"
+    ],
     "links": {
-      "source": "https://github.com/YOUR-GITHUB-USERNAME/smart-campus-checker",
+      "source": "https://github.com/AmirZholdasali/hotel-booking-microservices",
       "demo": null
     }
   },
   {
-    "id": "expense-tracker",
-    "tech": ["React", "LocalStorage", "Tailwind CSS"],
-    "links": { "source": "https://github.com/YOUR-GITHUB-USERNAME/expense-tracker", "demo": null }
+    "id": "University-system",
+    "tech": [
+      "Java"
+    ],
+    "links": {
+      "source": "https://github.com/AmirZholdasali/University-system.git",
+      "demo": null
+    }
   },
   {
-    "id": "personal-website",
-    "tech": ["React", "Vite", "Tailwind CSS", "i18next"],
-    "links": { "source": "https://github.com/YOUR-GITHUB-USERNAME/personal-website", "demo": null }
+    "id": "tsis-1-personal-website",
+    "tech": [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "i18next"
+    ],
+    "links": {
+      "source": "https://github.com/AmirZholdasali/personal-website",
+      "demo": "https://amir-tsis-freedev-app.rf.gd/"
+    }
   }
 ]

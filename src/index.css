@@ -8,6 +8,12 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Fallback focus ring for any focusable element without its own (NFR-03) */
+:focus-visible {
+  outline: 2px solid var(--color-sky-400);
+  outline-offset: 2px;
+}
+
 /* Offset anchor targets so the sticky header does not cover section titles */
 section[id] {
   scroll-margin-top: 4.5rem;

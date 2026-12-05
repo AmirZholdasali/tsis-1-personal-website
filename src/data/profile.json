@@ -1,16 +1,14 @@
 {
-  "email": "your.email@example.com",
+  "email": "zoldasaliamir@gmail.com",
   "socials": [
-    { "name": "GitHub", "url": "https://github.com/YOUR-GITHUB-USERNAME" },
-    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/YOUR-LINKEDIN" },
-    { "name": "Telegram", "url": "https://t.me/YOUR-TELEGRAM" }
+    {
+      "name": "GitHub",
+      "url": "https://github.com/AmirZholdasali"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://t.me/Sjdywb"
+    }
   ],
-  "skills": [
-    "JavaScript",
-    "React",
-    "HTML & CSS",
-    "Tailwind CSS",
-    "Git & GitHub",
-    "AI-assisted development"
-  ]
+  "skills": ["Java", "Python", "Spring", "Django", "Git & GitHub"]
 }

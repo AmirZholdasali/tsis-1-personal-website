@@ -14,7 +14,7 @@ export default function LanguageSwitcher({ className = '' }) {
             key={code}
             type="button"
             lang={code}
-            aria-label={name}
+            title={name}
             aria-pressed={active}
             onClick={() => i18n.changeLanguage(code)}
             className={`rounded-md px-2.5 py-1.5 text-xs font-semibold tracking-wide transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400 ${

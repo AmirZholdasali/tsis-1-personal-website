@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import Section from './Section.jsx';
+import Reveal from './Reveal.jsx';
 import ProjectCard from './ProjectCard.jsx';
 import projects from '../data/projects.json';
 
@@ -14,9 +15,11 @@ export default function Projects() {
       className="border-t border-slate-900"
     >
       <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {projects.map((project) => (
+        {projects.map((project, index) => (
           <li key={project.id}>
-            <ProjectCard project={project} />
+            <Reveal delay={index * 120} className="h-full">
+              <ProjectCard project={project} />
+            </Reveal>
           </li>
         ))}
       </ul>
